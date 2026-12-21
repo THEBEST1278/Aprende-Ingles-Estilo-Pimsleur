@@ -5,7 +5,7 @@
 set -e
 V=$(grep -o '?v=[0-9]*' index.html | head -1 | cut -d= -f2); N=$((V + 1))
 sed -i "s/?v=$V/?v=$N/g" index.html
-C=$(grep -o 'learn-russian-shell-v[0-9]*' sw.js | grep -o '[0-9]*$')
-sed -i "s/learn-russian-shell-v$C/learn-russian-shell-v$((C + 1))/" sw.js
+C=$(grep -o 'aprende-ingles-shell-v[0-9]*' sw.js | grep -o '[0-9]*$')
+sed -i "s/aprende-ingles-shell-v$C/aprende-ingles-shell-v$((C + 1))/" sw.js
 printf '{ "v": %s }\n' "$N" > version.json
 echo "version $N"
