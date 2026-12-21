@@ -105,6 +105,14 @@ node tools/recording_list.js        # las listas para grabar
 sh tools/bump.sh                    # versión nueva, para que las apps instaladas se actualicen
 ```
 
+## Mazo de Anki
+
+Todo el curso (menos las canciones) es también un mazo de Anki, con submazos para las unidades, los sonidos,
+las conversaciones, las frases nuevas y las familias de palabras, y las mismas grabaciones (la de un hablante
+nativo donde la hay). `.github/workflows/anki.yml` lo vuelve a crear cada vez que cambian el curso o sus audios
+y lo adjunta a la [versión anki](../../releases/tag/anki); la pestaña Ayuda tiene el enlace. Para crearlo tú
+mismo: `pip install genanki && python tools/make_anki.py`.
+
 ## Publicar
 
 La app son archivos estáticos: no hay nada que compilar. Con **GitHub Pages**: **Settings › Pages**,
