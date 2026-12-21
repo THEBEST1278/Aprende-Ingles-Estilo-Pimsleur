@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Aprende inglés de oído</title>
   <meta name="description" content="Curso de inglés gratis para hispanohablantes, de oído: escucha, recuerda en voz alta, entrena el oído para el acento y los sonidos difíciles, y repasa con repetición espaciada.">
-  <link rel="stylesheet" href="app/style.css?v=2">
+  <link rel="stylesheet" href="app/style.css?v=4">
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#a4243b">
   <link rel="icon" type="image/png" href="app/icons/icon-192.png">
@@ -87,6 +87,18 @@
           </div>
           <ol id="todaySteps" class="today-steps"></ol>
         </div>
+        <!-- The course as an Anki deck: shown until hidden on this device. -->
+        <div id="ankiNudge" class="card anki-nudge">
+          <p class="small"><b>Repaso extra con Anki.</b> Todo este curso también es un mazo de <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki</a>, con el mismo audio: más práctica en tu teléfono o computadora, junto con las lecciones de aquí. <a href="https://github.com/THEBEST1278/aprende-ingles-estilo-pimsleur/releases/download/anki/Aprende-ingles-de-oido.apkg">Descargar el mazo</a> <span class="muted">(20 MB)</span></p>
+          <button id="ankiNudgeHide" class="link" type="button" aria-label="Ocultar">✕</button>
+        </div>
+        <script>
+          (() => {
+            const k = 'ankiNudge:aprende-ingles-estilo-pimsleur', el = document.getElementById('ankiNudge');
+            try { if (localStorage.getItem(k)) el.hidden = true; } catch {}
+            document.getElementById('ankiNudgeHide').onclick = () => { el.hidden = true; try { localStorage.setItem(k, '1'); } catch {} };
+          })();
+        </script>
         <button id="statusChip" class="chip" type="button"></button>
         <p id="voiceInfo" class="muted small"></p>
         <p id="offlineNudge" class="muted small center" hidden><span id="offlineNudgeText"></span> <button id="offlineNudgeBtn" class="link">Descargar para usar sin conexión</button></p>
@@ -350,7 +362,7 @@
         </div>
         <div class="card">
           <h2 class="card-title">Mazo de Anki</h2>
-          <p class="small">¿Prefieres tarjetas? Todas las frases, líneas de conversación, frases nuevas, familias de palabras y sonidos de este curso también son un mazo de <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki</a>, con un submazo para cada unidad y las mismas grabaciones. Cada frase tiene dos tarjetas: de español a inglés y de inglés a español. Si descargas un mazo más nuevo, al importarlo se actualizan tus tarjetas y conservas tu progreso.</p>
+          <p class="small">¿Quieres repasar más entre lecciones? Todas las frases, líneas de conversación, frases nuevas, familias de palabras y sonidos de este curso también son un mazo de <a href="https://apps.ankiweb.net/" target="_blank" rel="noopener">Anki</a>, con un submazo para cada unidad y las mismas grabaciones. Cada frase tiene dos tarjetas: de español a inglés y de inglés a español. Si descargas un mazo más nuevo, al importarlo se actualizan tus tarjetas y conservas tu progreso.</p>
           <p class="small"><a href="https://github.com/THEBEST1278/aprende-ingles-estilo-pimsleur/releases/download/anki/Aprende-ingles-de-oido.apkg">Descargar el mazo de Anki</a> (unos 20 MB)</p>
         </div>
         <div class="card">
@@ -481,19 +493,19 @@
     <div id="wordCardBody"></div>
   </div>
 
-  <script src="app/pron.js?v=2"></script>
-  <script src="app/lang.js?v=2"></script>
-  <script src="app/course.js?v=2"></script>
-  <script src="app/dialogues.js?v=2"></script>
-  <script src="app/songs.js?v=2"></script>
-  <script src="app/letters.js?v=2"></script>
-  <script src="app/audio-manifest.js?v=2"></script>
-  <script src="app/audio-timing.js?v=2"></script>
-  <script src="app/native-audio.js?v=2"></script>
-  <script src="app/etymology.js?v=2"></script>
-  <script src="app/lexicon.js?v=2"></script>
-  <script src="app/tones.js?v=2"></script>
-  <script src="app/drills.js?v=2"></script>
-  <script src="app/app.js?v=2"></script>
+  <script src="app/pron.js?v=4"></script>
+  <script src="app/lang.js?v=4"></script>
+  <script src="app/course.js?v=4"></script>
+  <script src="app/dialogues.js?v=4"></script>
+  <script src="app/songs.js?v=4"></script>
+  <script src="app/letters.js?v=4"></script>
+  <script src="app/audio-manifest.js?v=4"></script>
+  <script src="app/audio-timing.js?v=4"></script>
+  <script src="app/native-audio.js?v=4"></script>
+  <script src="app/etymology.js?v=4"></script>
+  <script src="app/lexicon.js?v=4"></script>
+  <script src="app/tones.js?v=4"></script>
+  <script src="app/drills.js?v=4"></script>
+  <script src="app/app.js?v=4"></script>
 </body>
 </html>
