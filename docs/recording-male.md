@@ -18,9 +18,9 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `60a7689971` | Good afternoon! | gud afternúun! | buenas tardes |  |
 | `0846f39cb3` | Good evening! | gud íivning! | buenas noches (al llegar) |  |
 | `5e275405b7` | good night | gud nait | example in the note for: buenas noches (al llegar) |  |
-| `f455f2a8df` | My name is David. | mai neim iz déivid. | me llamo {David/Sarah} |  |
-| `d668146723` | is David. | iz déivid. | part of: me llamo {David/Sarah} |  |
-| `e0a1676bc1` | I'm David | aim déivid | example in the note for: me llamo {David/Sarah} |  |
+| `f455f2a8df` | My name is David. | mai neim iz déivid. | me llamo David |  |
+| `d668146723` | is David. | iz déivid. | part of: me llamo David |  |
+| `e0a1676bc1` | I'm David | aim déivid | example in the note for: me llamo David |  |
 | `c88dda5d6c` | What's your name? | wats yor neim? | ¿cómo te llamas? |  |
 | `83d3c5d7f7` | your name? | yor neim? | part of: ¿cómo te llamas? |  |
 | `7e10af251b` | What's | wats | example in the note for: ¿cómo te llamas? |  |
@@ -44,7 +44,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `811f5b635e` | See you later! | sii yuu léiter! | nos vemos |  |
 | `3d637fc604` | see | sii | example in the note for: nos vemos |  |
 | `15780c23a0` | Good night! | gud nait! | buenas noches (al despedirse) |  |
-| `07b7048dd0` | Good morning! My name is David. | gud mórning! mai neim iz déivid. | conversation: ¡Buenos días! Me llamo {David/Sarah}. |  |
+| `07b7048dd0` | Good morning! My name is David. | gud mórning! mai neim iz déivid. | conversation: ¡Buenos días! Me llamo David. |  |
 | `4d0deab725` | Nice to meet you. I'm Mike. How are you? | nais tuu miit yuu. aim maik. jau ar yuu? | conversation: Mucho gusto. Soy Mike. ¿Cómo estás? |  |
 | `186cfd9ffc` | I'm fine, thanks. And you? | aim fain, thanks. and yuu? | conversation: Bien, gracias. ¿Y tú? |  |
 | `1ccf4a2776` | Good, thank you. See you later! | gud, thank yuu. sii yuu léiter! | conversation: Bien, gracias. ¡Nos vemos! |  |
@@ -220,7 +220,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `a18081d2dd` | What time is it? | wat taim iz it? | ¿qué hora es? |  |
 | `9ce8191989` | How long? | jau long? | ¿cuánto tiempo? |  |
 | `c71f447d1e` | Who are you? | juu ar yuu? | conversation: ¿Quién eres? |  |
-| `e6b5e47bfc` | I'm your new neighbor. My name is David. | aim yor nuu néiber. mai neim iz déivid. | conversation: Soy tu vecino nuevo. Me llamo {David/Sarah}. |  |
+| `e6b5e47bfc` | I'm your new neighbor. My name is David. | aim yor nuu néiber. mai neim iz déivid. | conversation: Soy tu vecino nuevo. Me llamo David. |  |
 | `1cfab257c5` | I'm from Mexico. How old are you? | aim fram méksekou. jau ould ar yuu? | conversation: Soy de México. ¿Cuántos años tienes? |  |
 | `d3eb89968a` | I'm seven. Why are you here? | aim séven. wai ar yuu jiir? | conversation: Tengo siete. ¿Por qué estás aquí? |  |
 | `c0920bb2f5` | Because I live here now! | bikóz ai liv jiir nau! | conversation: ¡Porque ahora vivo aquí! |  |
@@ -650,8 +650,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `ec6b08776d` | Hello? | jelóu? | bueno, ¿diga? |  |
 | `aaf4c61ddc` | hello | jelóu | example in the note for: bueno, ¿diga? |  |
 | `4324229a6f` | Who's calling? | juuz kóling? | ¿quién habla? |  |
-| `ec8d7f71a3` | This is David. | dhis iz déivid. | habla {David/Sarah} |  |
-| `87fe39902c` | this is | dhis iz | example in the note for: habla {David/Sarah} |  |
+| `ec8d7f71a3` | This is David. | dhis iz déivid. | habla David |  |
+| `87fe39902c` | this is | dhis iz | example in the note for: habla David |  |
 | `078cc1e132` | Can I speak to Anna? | kan ai spiik tuu áne? | ¿puedo hablar con Ana? |  |
 | `0c121a10e2` | Hold on, please. | jould an, pliiz. | un momento |  |
 | `2cff70c3a4` | She's not here. | shiiz nat jiir. | no está |  |
@@ -663,7 +663,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `1a66e7fe60` | to text | tuu tekst | example in the note for: mándame un mensaje |  |
 | `77fa396511` | My battery is dying. | mai báteri iz dáiing. | se me acaba la batería |  |
 | `6feee81f0e` | Talk to you later. | tok tuu yuu léiter. | hablamos luego |  |
-| `dc05c77b7d` | Hi, this is David. Can I speak to Anna? | jai, dhis iz déivid. kan ai spiik tuu áne? | conversation: Hola, habla {David/Sarah}. ¿Puedo hablar con Ana? |  |
+| `dc05c77b7d` | Hi, this is David. Can I speak to Anna? | jai, dhis iz déivid. kan ai spiik tuu áne? | conversation: Hola, habla David. ¿Puedo hablar con Ana? |  |
 | `d37b42e46c` | Hold on, please. Sorry, she's not here. | jould an, pliiz. sári, shiiz nat jiir. | conversation: Un momento, por favor. Lo siento, no está. |  |
 | `4a00483221` | Okay. Can I leave a message? | oukéi. kan ai liiv e mésedy? | conversation: Está bien. ¿Puedo dejar un mensaje? |  |
 | `616f41521c` | Sure. What's your number? | shur. wats yor námber? | conversation: Claro. ¿Cuál es su número? |  |
