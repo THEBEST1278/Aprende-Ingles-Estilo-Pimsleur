@@ -7,8 +7,9 @@
   // tilde en la sílaba fuerte. Las palabras que no están se dejan como se escriben.
   const entry = w => PRON[lower(w)];
   const guideOf = w => { const e = entry(w); return e ? (Array.isArray(e) ? e[0] : e) : null; };
-  function word(w) {
-    const g = guideOf(w);
+  function word(w, verb) {
+    const e = verb && PRON[lower(w) + '>'];
+    const g = e ? (Array.isArray(e) ? e[0] : e) : guideOf(w);
     return g ? g.replace(/·/g, '') : w;
   }
   // Nombres y palabras que siempre llevan mayúscula (no se bajan al empezar la frase).
@@ -69,7 +70,8 @@
     // La guía de pronunciación: una unidad por palabra, en letras del español, con tilde en la sílaba
     // fuerte (hello: jelóu).
     romanize(text) {
-      return String(text || '').replace(WORD, w => word(w)).replace(/[“”]/g, '"');
+      // después de to, I, you… es el verbo: to record, reCORD
+      return String(text || '').replace(WORD, (w, i, all) => word(w, /(?:^|[^A-Za-z'])(?:to|I|you|we|they|can|will|don't)\s+$/i.test(all.slice(0, i)))).replace(/[“”]/g, '"');
     },
     // La clave de la grabación y del significado de una palabra: la palabra misma, en minúscula
     // cuando la mayúscula está solo porque empieza la frase (no en nombres ni en I).
