@@ -1,7 +1,7 @@
 {
   "name": "Aprende inglés de oído",
   "short_name": "Inglés",
-  "description": "Curso de inglés de oído para hispanohablantes, con repaso espaciado. Funciona sin conexión.",
+  "description": "Curso de inglés de oído, con repaso espaciado. Funciona sin conexión.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

@@ -2,7 +2,7 @@
 
 *English by ear*
 
-Un curso de **inglés americano** gratis, para hispanohablantes, que se aprende **escuchando y
+Un curso de **inglés americano** gratis, que se aprende **escuchando y
 hablando, sin tener que leer al principio**. Funciona como Pimsleur y Anki juntos. El narrador habla
 español; las voces hablan inglés. Como el inglés no se dice como se escribe, el curso entrena desde la
 primera semana **los sonidos que el español no tiene** (la *th*, la *v*, la i larga y la corta) y **el

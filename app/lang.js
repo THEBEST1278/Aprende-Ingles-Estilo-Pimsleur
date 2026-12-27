@@ -1,4 +1,4 @@
-// El idioma que enseña esta app: inglés (americano), para hispanohablantes. Todo lo que el motor
+// El idioma que enseña esta app: inglés (americano). Todo lo que el motor
 // (app.js) necesita saber del inglés está aquí. El narrador habla español; las voces hablan inglés.
 (function () {
   const PRON = (typeof window !== 'undefined' && window.PRON) || (typeof require !== 'undefined' ? (() => { try { global.window = global.window || {}; require('./pron.js'); return window.PRON; } catch (e) { return {}; } })() : {});

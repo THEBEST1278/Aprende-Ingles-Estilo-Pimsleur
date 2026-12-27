@@ -1,4 +1,4 @@
-// El curso: inglés americano de todos los días, para hispanohablantes.
+// El curso: inglés americano de todos los días.
 //
 // Cada item es algo que el estudiante aprende a DECIR.
 //   en    – lo que pregunta el narrador en español ("¿Cómo se dice: <en>?"). (El campo se llama en
