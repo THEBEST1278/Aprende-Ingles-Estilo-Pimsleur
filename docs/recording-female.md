@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 919 recorded so far.
+For a woman: these are the forms a woman says. 0 of 951 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1109,3 +1109,40 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `5382bf21e9` | Let's talk and walk. | lets tok and wok. | example for l: Platiquemos y caminemos. |  |
 | `52ab86a872` | hour | áuer | name of h (letter) |  |
 | `2d1f7e5220` | In one hour. | in wan áuer. | example for h: En una hora. |  |
+
+## Short texts
+
+| File name | English | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `cf9b77061f` | Open | óupen | Letreros en la calle: Abierto |  |
+| `57130ea5e8` | Closed today | klouzd tedéi | Letreros en la calle: Cerrado hoy |  |
+| `f83b6fe3ae` | Exit | égzit | Letreros en la calle: Salida |  |
+| `69358ee70a` | Bathroom | báthruum | Letreros en la calle: Baño |  |
+| `2f6c536bc2` | Pharmacy | fármesi | Letreros en la calle: Farmacia |  |
+| `920cbcc311` | Hello! My name is Sarah. | jelóu! mai neim iz sére. | Sarah se presenta: ¡Hola! Me llamo Sarah. |  |
+| `dfe116624c` | I live in Boston. | ai liv in básten. | Sarah se presenta: Vivo en Boston. |  |
+| `ce8f79bd96` | I'm thirty, and I'm a teacher. | aim thérti, and aim e tíicher. | Sarah se presenta: Tengo treinta años y soy maestra. |  |
+| `fae5cebce7` | I'm married, and I have two children. | aim mérid, and ai jav tuu chíldren. | Sarah se presenta: Estoy casada y tengo dos hijos. |  |
+| `bb78a2c15e` | Please go to the market. | pliiz gou tuu dhe márket. | La lista de compras: Por favor, ve al mercado. |  |
+| `b409b83574` | We need bread, milk, and eggs. | wii niid bred, milk, and egz. | La lista de compras: Necesitamos pan, leche y huevos. |  |
+| `e493147cb5` | And a kilo of tomatoes. | and e kílou av teméitouz. | La lista de compras: Y un kilo de tomates. |  |
+| `0dd898244f` | Don't buy fish. It's too expensive. | dount bai fish. its tuu ikspénsiv. | La lista de compras: No compres pescado: es demasiado caro. |  |
+| `215fa7b6c9` | Thank you! See you tonight. | thank yuu! sii yuu tenáit. | La lista de compras: ¡Gracias! Nos vemos esta noche. |  |
+| `796d1a69b6` | Hi! I'm in Chicago now. | jai! aim in shekágou nau. | Un mensaje desde Chicago: ¡Hola! Ahora estoy en Chicago. |  |
+| `2b59803014` | It's my first time here, and it's very beautiful. | its mai ferst taim jiir, and its véri byúutefel. | Un mensaje desde Chicago: Es mi primera vez aquí, y es muy bonito. |  |
+| `1e270ea50e` | Yesterday I went to the museum. | yésterdei ai went tuu dhe myuzíiem. | Un mensaje desde Chicago: Ayer fui al museo. |  |
+| `1dc4a58034` | The food is very good, and it's cheap. | dhe fuud iz véri gud, and its chiip. | Un mensaje desde Chicago: La comida es muy buena y es barata. |  |
+| `61bbcd8311` | It's going to rain tomorrow, so I'm staying at the hotel. | its góuing tuu rein temárou, sou aim stéiing at dhe joutél. | Un mensaje desde Chicago: Mañana va a llover, así que me quedo en el hotel. |  |
+| `bf013fb330` | I miss you! | ai mis yuu! | Un mensaje desde Chicago: ¡Te extraño! |  |
+| `114cd806fc` | Hello, my dear! How are you today? | jelóu, mai dir! jau ar yuu tedéi? | Un mensaje de la abuela: ¡Hola, mi amor! ¿Cómo estás hoy? |  |
+| `448cca345d` | Your mom says you have a fever. | yor mam sez yuu jav e fíiver. | Un mensaje de la abuela: Tu mamá dice que tienes fiebre. |  |
+| `5513ec925e` | Drink tea and sleep a lot. | drink tii and sliip e lat. | Un mensaje de la abuela: Toma té y duerme mucho. |  |
+| `fd0cf40fff` | Don't go to work tomorrow. | dount gou tuu werk temárou. | Un mensaje de la abuela: No vayas al trabajo mañana. |  |
+| `2147a25d3c` | I'm praying for you. | aim préiing for yuu. | Un mensaje de la abuela: Estoy orando por ti. |  |
+| `54e7ea736a` | Get well soon. God bless you! | guet wel suun. gad bles yuu! | Un mensaje de la abuela: Que te mejores pronto. ¡Dios te bendiga! |  |
+| `cd26944f98` | One day, Emma went to the market. | wan dei, éme went tuu dhe márket. | La billetera perdida: Un día, Emma fue al mercado. |  |
+| `ae950e2b22` | Suddenly she said, "Where is my wallet?" | sádenli shii sed, "wer iz mai wólet?" | La billetera perdida: De repente dijo: «¿Dónde está mi billetera?». |  |
+| `3866de8d65` | She was very worried. | shii waz véri wérid. | La billetera perdida: Estaba muy preocupada. |  |
+| `cf8e0d6026` | A man said, "Is this your wallet?" | e man sed, "iz dhis yor wólet?" | La billetera perdida: Un hombre dijo: «¿Esta es tu billetera?». |  |
+| `c1939a0d1e` | "Yes! Thank you!" said Emma. | "yes! thank yuu!" sed éme. | La billetera perdida: «¡Sí! ¡Gracias!», dijo Emma. |  |
+| `169c85de2f` | In the end, she was happy. "Thank God!" | in dhe end, shii waz jápi. "thank gad!" | La billetera perdida: Al final estaba feliz. «¡Gracias a Dios!». |  |

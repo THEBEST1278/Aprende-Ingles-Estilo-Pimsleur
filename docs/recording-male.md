@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 919 recorded so far.
+For a man: these are the forms a man says. 0 of 935 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1109,3 +1109,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `5382bf21e9` | Let's talk and walk. | lets tok and wok. | example for l: Platiquemos y caminemos. |  |
 | `52ab86a872` | hour | áuer | name of h (letter) |  |
 | `2d1f7e5220` | In one hour. | in wan áuer. | example for h: En una hora. |  |
+
+## Short texts
+
+| File name | English | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `cf9b77061f` | Open | óupen | Letreros en la calle: Abierto |  |
+| `57130ea5e8` | Closed today | klouzd tedéi | Letreros en la calle: Cerrado hoy |  |
+| `f83b6fe3ae` | Exit | égzit | Letreros en la calle: Salida |  |
+| `69358ee70a` | Bathroom | báthruum | Letreros en la calle: Baño |  |
+| `2f6c536bc2` | Pharmacy | fármesi | Letreros en la calle: Farmacia |  |
+| `9c8df17798` | Hi! Sorry, I'm late. | jai! sári, aim leit. | Un amigo que llega tarde: ¡Hola! Perdón, voy tarde. |  |
+| `360a2e003a` | It's raining a lot. | its réining e lat. | Un amigo que llega tarde: Está lloviendo mucho. |  |
+| `fd60fea6c4` | I'm on the bus. | aim an dhe bas. | Un amigo que llega tarde: Estoy en el autobús. |  |
+| `ed308b65b6` | I'll be at the cafe in ten minutes. | ail bii at dhe keféi in ten mínets. | Un amigo que llega tarde: Llego al café en diez minutos. |  |
+| `2d4411f0fc` | I'm very hungry! See you soon! | aim véri jángri! sii yuu suun! | Un amigo que llega tarde: ¡Tengo mucha hambre! ¡Nos vemos pronto! |  |
+| `cd26944f98` | One day, Emma went to the market. | wan dei, éme went tuu dhe márket. | La billetera perdida: Un día, Emma fue al mercado. |  |
+| `ae950e2b22` | Suddenly she said, "Where is my wallet?" | sádenli shii sed, "wer iz mai wólet?" | La billetera perdida: De repente dijo: «¿Dónde está mi billetera?». |  |
+| `3866de8d65` | She was very worried. | shii waz véri wérid. | La billetera perdida: Estaba muy preocupada. |  |
+| `cf8e0d6026` | A man said, "Is this your wallet?" | e man sed, "iz dhis yor wólet?" | La billetera perdida: Un hombre dijo: «¿Esta es tu billetera?». |  |
+| `c1939a0d1e` | "Yes! Thank you!" said Emma. | "yes! thank yuu!" sed éme. | La billetera perdida: «¡Sí! ¡Gracias!», dijo Emma. |  |
+| `169c85de2f` | In the end, she was happy. "Thank God!" | in dhe end, shii waz jápi. "thank gad!" | La billetera perdida: Al final estaba feliz. «¡Gracias a Dios!». |  |
